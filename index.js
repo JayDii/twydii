@@ -89,6 +89,15 @@ function getFeedHtml(){
         }
         
         let repliesHtml = ''
+
+        repliesHtml += `
+                    <div class="tweet-reply">
+                        <div class="tweet-input-area">
+                            <textarea placeholder="Post your reply" id="reply-input"></textarea>
+                        </div>
+                    </div>
+        
+        `
         
         if(tweet.replies.length > 0){
             tweet.replies.forEach(function(reply){
